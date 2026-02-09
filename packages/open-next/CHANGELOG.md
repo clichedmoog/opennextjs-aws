@@ -1,5 +1,11 @@
 # open-next
 
+## 3.9.16
+
+### Patch Changes
+
+- [#1107](https://github.com/opennextjs/opennextjs-aws/pull/1107) [`0344a7d8c7872e50186e4676748861082f7b85a8`](https://github.com/opennextjs/opennextjs-aws/commit/0344a7d8c7872e50186e4676748861082f7b85a8) Thanks [@conico974](https://github.com/conico974)! - Fix for setting PPR data
+
 ## 3.9.15
 
 ### Patch Changes

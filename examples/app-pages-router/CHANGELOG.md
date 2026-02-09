@@ -1,5 +1,12 @@
 # app-pages-router
 
+## 0.1.54
+
+### Patch Changes
+
+- Updated dependencies [[`0344a7d8c7872e50186e4676748861082f7b85a8`](https://github.com/opennextjs/opennextjs-aws/commit/0344a7d8c7872e50186e4676748861082f7b85a8)]:
+  - @opennextjs/aws@3.9.16
+
 ## 0.1.53
 
 ### Patch Changes
